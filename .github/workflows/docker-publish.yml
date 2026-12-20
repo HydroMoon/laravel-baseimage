@@ -28,7 +28,7 @@ jobs:
       matrix:
         include:
           # Same matrix as the Jenkinsfile (BASE_IMAGE;VERSION), pinned to exact patch releases. PHP 8.1 dropped (EOL).
-          - php_version: "8.2.36"
+          - php_version: "8.2.37"
             tag: php-8.2
 
     steps:
